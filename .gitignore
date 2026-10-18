@@ -1,0 +1,16 @@
+node_modules/
+.expo/
+dist/
+ios/
+android/
+.env*
+*.zip
+*.ps1
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+*service-account*.json
+credentials.json
+*.log

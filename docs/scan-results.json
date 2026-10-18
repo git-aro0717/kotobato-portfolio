@@ -1,0 +1,25 @@
+{
+  "history": {
+    "commits": "8",
+    "blobs": 55,
+    "findings": {
+      "email": [
+        "package-lock.json"
+      ],
+      "firebaseClient": [
+        "src/Online.js"
+      ]
+    }
+  },
+  "public": {
+    "files": 31,
+    "js": 5,
+    "json": 5,
+    "assetReferences": 14,
+    "findings": {
+      "email": [
+        "package-lock.json"
+      ]
+    }
+  }
+}
