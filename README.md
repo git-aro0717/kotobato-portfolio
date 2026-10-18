@@ -21,6 +21,16 @@
 | ネット対戦（β） | 合言葉ルーム、3ゲーム、通報・ブロック、対局記録 |
 | 操作 | 五十音・フリック入力、音声、振動 |
 
+## スクリーンショット
+
+実機画像は準備中です。[保存先・撮影と追加手順](docs/screenshots/README.md)を用意しています。画像追加後はここにロビー・しりとり・カルタを掲載し、[詳細な画面構成](docs/screens.md)から残りの画面を案内します。
+
+<!-- 画像を保存し確認した後、存在する画像の行だけコメントの外へ移動してください。
+![ロビー（撮影対象とバージョンを追記）](docs/screenshots/lobby.png)
+![しりとり（撮影対象とバージョンを追記）](docs/screenshots/shiritori.png)
+![カルタ（撮影対象とバージョンを追記）](docs/screenshots/karuta.png)
+-->
+
 ## 技術スタック
 
 Expo SDK 54、React 19.1、React Native 0.81.5、Firebase JS SDK 12系、expo-av、expo-haptics。React Nativeが画面・入力・CPU戦を、Firebase Realtime Databaseが部屋・対局状態の同期を担当します。CPUは辞書とルールに基づく処理で、LLMではありません。製品のビルド・提出設定はEASでした。
@@ -41,5 +51,7 @@ SDK 54対応のExpo Goまたは開発ビルドを使用します。iOSシミュ�
 - [公開対象・除外対象と安全性](docs/publication.md)
 - [検査・動作確認](docs/verification.md)
 - [Wantedly・Green向け紹介文](docs/profiles.md)
+- [公開前の最終確認・ファイル一覧](docs/final-review.md)
+- [承認後のGitHub公開手順](docs/github-publish.md)
 
 閲覧用ポートフォリオとして準備しました。コード全体への新しいOSSライセンス付与は行っていません。
